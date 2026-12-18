@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hiether Fhiona L. Liloan — Web &amp; Documentation Builder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-avatar">
+          <img src="92c0d9d6-cb41-4c52-9294-63b30e4b94ab_2.jfif" alt="Hiether Fhiona L. Liloan" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <span class="brand-fallback" style="display:none;">HFL</span>
+        </span>
+        <span class="brand-name">Hiether Fhiona L. Liloan</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle color theme">
+          <span class="theme-icon" aria-hidden="true">🌙</span>
+          <span class="theme-label">Dark</span>
+        </button>
+        <button id="menuToggle" class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+
+    <div id="mobileNav" class="mobile-nav" hidden>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">BSIT 4th Year • Northern Bukidnon State College</p>
+          <h1 class="hero-title">Hiether Fhiona L. Liloan</h1>
+          <p class="hero-subtitle">Web &amp; Documentation Builder</p>
+          <p class="hero-desc">
+            Born and raised in Sankanan, Manolo Fortich, Bukidnon. I enjoy organizing technical workflows,
+            collaborating with teams, and building practical web and documentation solutions that support my local community.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="portrait-glow"></div>
+          <div class="portrait-frame">
+            <img
+              src="src/Hiether.jfif"
+              alt="Portrait of Hiether Fhiona L. Liloan"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="portrait-fallback" style="display:none;">HFL</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">About Me</p>
+          <h2>Practical Technology &amp; Clear Documentation</h2>
+        </div>
+
+        <p class="about-lead">
+          I am a 4th-year student pursuing a Bachelor of Science in Information Technology at Northern Bukidnon State College.
+          From Sankanan, Manolo Fortich, Bukidnon, I focus on structuring clear systems, maintaining reliable documentation,
+          and delivering accessible digital tools.
+        </p>
+
+        <div class="cards-grid three-col">
+          <article class="card">
+            <span class="card-tag">Academic Focus</span>
+            <h3>BS in Information Technology</h3>
+            <p>4th-year student at Northern Bukidnon State College with coursework in web development, systems integration, and applied research.</p>
+          </article>
+          <article class="card">
+            <span class="card-tag">Core Focus</span>
+            <h3>Web &amp; Documentation</h3>
+            <p>Translating community and organizational workflows into structured web interfaces, technical guides, and maintainable records.</p>
+          </article>
+          <article class="card">
+            <span class="card-tag">Hometown</span>
+            <h3>Sankanan, Manolo Fortich</h3>
+            <p>Rooted in Bukidnon, building collaborative solutions tailored to local health, education, and community needs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Capabilities</p>
+          <h2>Skills &amp; Tools</h2>
+        </div>
+
+        <div class="cards-grid three-col">
+          <article class="card">
+            <h3>🎨 Front End</h3>
+            <ul class="skill-list">
+              <li>HTML &amp; CSS</li>
+              <li>JavaScript</li>
+              <li>Bootstrap</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>⚙️ Backend</h3>
+            <ul class="skill-list">
+              <li>Node.js</li>
+              <li>Supabase</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>🧰 Other Skills</h3>
+            <ul class="skill-list">
+              <li>Canva</li>
+              <li>Excel</li>
+              <li>Computer Hardware</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Portfolio</p>
+          <h2>Featured Projects</h2>
+        </div>
+
+        <div class="cards-grid three-col">
+          <article class="card project-card">
+            <h3>Prenatrack</h3>
+            <p>
+              A Web-Based Maternal Health Monitoring and Decision Support System with Mapping and SMS Notifications for Barangay Sankanan.
+            </p>
+            <div class="tags">
+              <span>Web System</span>
+              <span>Mapping</span>
+              <span>SMS Alerts</span>
+              <span>Decision Support</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <h3>Animated Storybook</h3>
+            <p>
+              An interactive and animated online storybook for children designed for engaging digital reading.
+            </p>
+            <div class="tags">
+              <span>Interactive</span>
+              <span>Animation</span>
+              <span>HTML &amp; CSS</span>
+              <span>JavaScript</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <h3>SHA-CONVEYANCE</h3>
+            <p>
+              Community conveyance and routing support initiative built for clear location tracking and coordination.
+            </p>
+            <div class="tags">
+              <span>Geo-Mapping</span>
+              <span>HTML &amp; CSS</span>
+              <span>JavaScript</span>
+              <span>Community Tech</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Academic Journey</p>
+          <h2>Educational Background</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-period">2023 – Present</span>
+            <h3>Bachelor of Science in Information Technology</h3>
+            <p>Northern Bukidnon State College</p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-period">2021 – 2023</span>
+            <h3>Information and Communication Technology</h3>
+            <p>Asian Business Cabletow Cooperative Academy</p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-period">2017 – 2021</span>
+            <h3>Junior High School</h3>
+            <p>Sankanan, Manolo Fortich, Bukidnon</p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-period">2010 – 2017</span>
+            <h3>Elementary</h3>
+            <p>Laranjo Elementary School — Sankanan, Manolo Fortich, Bukidnon</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-kicker">Get in Touch</p>
+          <h2>Let's Work Together</h2>
+          <p class="section-sub">Have a project idea, collaboration, or question? Send me a quick message or reach out directly.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-card">
+              <div>
+                <span class="label">Email</span>
+                <p id="emailValue">lhietherfhiona@gmail.com</p>
+              </div>
+              <button type="button" class="copy-btn" data-copy="lhietherfhiona@gmail.com">Copy</button>
+            </div>
+
+            <div class="contact-card">
+              <div>
+                <span class="label">Phone</span>
+                <p id="phoneValue">+63 963 893 6612</p>
+              </div>
+              <button type="button" class="copy-btn" data-copy="+63 963 893 6612">Copy</button>
+            </div>
+
+            <div class="contact-card">
+              <div>
+                <span class="label">Location</span>
+                <p>Sankanan, Manolo Fortich, Bukidnon</p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div>
+                <span class="label">Social</span>
+                <p>
+                  <a
+                    href="https://www.facebook.com/hietherfiona.linsaganliloan"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-link"
+                  >
+                    <span class="fb-badge" aria-hidden="true">f</span>
+                    Facebook
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <form id="contactForm" class="card contact-form" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="haide@example.com" required />
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or inquiry..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Hiether Fhiona L. Liloan All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
